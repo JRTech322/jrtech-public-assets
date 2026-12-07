@@ -16,4 +16,4 @@ Public, finished Instagram images for the three JRTECH accounts (@zerocomfortake
 
 Finished, publication-ready PNG exports only.
 
-Never commit AI instructions, project memory, content calendars, research, captions drafts, source code, templates, credentials or business strategy.
+Never commit AI instructions, project memory, content calendars, research, caption drafts, source code, templates, credentials or business strategy.
